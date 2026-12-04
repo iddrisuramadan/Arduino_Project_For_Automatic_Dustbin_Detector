@@ -1,2 +1,9 @@
 # Arduino_Project_For_Automatic_Dustbin_Detector
 An automatic dustbin detector, that opens when an object is close and closes when and after the rubbish is put in it. It gives a beep sound when the dustbin is full it does not open till you dump the rubbish 
+
+Devices Used:
+1. Servo Motors
+2. Ultrasonic Sensor * 2
+3. Servo Pins
+4. Buzzer * 1
+5. Buzzer pins
