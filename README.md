@@ -8,3 +8,5 @@ Devices Used:
 4. Buzzer * 1
 5. Buzzer pins
 6.And a small container with led, but small washing machine container was used for this project.
+<img width="224" height="224" alt="images" src="https://github.com/user-attachments/assets/8bddbf56-eb54-4c67-adcc-32e3364d8b90" />
+
