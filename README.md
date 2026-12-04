@@ -7,4 +7,4 @@ Devices Used:
 3. Servo Pins
 4. Buzzer * 1
 5. Buzzer pins
-And a small container with led, but small washing machine container was used for this project.
+6.And a small container with led, but small washing machine container was used for this project.
